@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h3>Expense Tracker</h3>
+            
+        <div class="balance">
+        <p>Your Balance</p>
+        <p class="balanceAmount" style="color: rgb(165, 23, 165)">$ 0</p>
+        </div>
+
+        <div class="cards">
+            <div class="card" style="background-color: rgb(243, 238, 232);">
+            <p>Income</p>
+            <p class="income">$ 0 </p>
+            </div>
+            <div class="card" style="background-color: rgb(248, 222, 213);">
+            <p>Expenses</p>
+            <p  class="expense">$ 0</p>
+            </div>
+        </div>
+
+        <div class="addTransactions">
+            
+            <h3>Add Transactions</h3>
+            <select name="incomeExpense" id="dropdown">
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+            <p>Description</p>
+            <input type="text" class="Description" placeholder="Enter Description">
+            <p>Amount</p>
+            <input type="number" class="inputAmount"  placeholder="Enter Amount">
+            <button>Add Transaction</button>
+        </div>
+
+        <div class="transactionHistory">
+           <b><p style="color: rgb(165, 23, 165)">Transaction History</p></b>
+            <table>
+                <tr>
+                <th>Description</th>
+                <th>Amount</th>
+                <th>Transaction Type</th>
+                </tr>
+
+                
+                
+            </table>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
